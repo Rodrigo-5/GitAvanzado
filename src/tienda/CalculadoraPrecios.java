@@ -8,7 +8,9 @@ public class CalculadoraPrecios {
     public static double calcularPrecioFinal(double precio) {
         return precio + calcularIVA(precio);
     }
-
+    public static double aplicarDescuento(double precio, double porcentaje) {
+        return precio - (precio * (porcentaje / 100.0));
+    }
     public static void main(String[] args) {
         double precio = 100;
         System.out.println("Precio base: " + precio);
