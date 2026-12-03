@@ -2,7 +2,7 @@ package tienda;
 
 public class CalculadoraPrecios {
 	public static double calcularIVA(double precio) {
-        return precio * 0.21;
+        return precio * 0.50;
     }
 
     public static double calcularPrecioFinal(double precio) {
