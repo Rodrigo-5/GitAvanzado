@@ -20,4 +20,7 @@ public class CalculadoraPrecios {
         System.out.println("IVA: " + calcularIVA(precio));
         System.out.println("Precio final: " + calcularPrecioFinal(precio));
     }
+	public static void mostrarBienvenida() {
+        System.out.println("Bienvenido a nuestra tienda");
+    }
 }
